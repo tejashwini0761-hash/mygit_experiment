@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+my first git repo
+=======
+learing switching branches
+>>>>>>> 7c05789 (switching branch)
